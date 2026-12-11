@@ -5,7 +5,7 @@
 	"name": "Litematica HUD 中文方块名",
 	"description": "将投影右上角 Block Info Lines 的方块注册名替换为游戏语言中的方块名。",
 	"authors": ["GoldenEagle"],
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"environment": "client",
 	"mixins": [
 		"litematica-hud-zh.mixins.json"
