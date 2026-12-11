@@ -1,0 +1,3 @@
+{
+	"install": "sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y openjdk-17-jdk unzip curl && java -version && chmod +x ./gradlew && ./gradlew build --no-daemon && mkdir -p dist && cp build/libs/litematica-hud-zh-1.0.0.jar dist/ && ls -la dist build/libs"
+}

@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "litematica-hud-zh",
+	"version": "${version}",
+	"name": "Litematica HUD 中文方块名",
+	"description": "将投影右上角 Block Info Lines 的方块注册名替换为游戏语言中的方块名。",
+	"authors": ["GoldenEagle"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"mixins": [
+		"litematica-hud-zh.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.20.4",
+		"java": ">=17",
+		"litematica": "*",
+		"malilib": "*"
+	}
+}
